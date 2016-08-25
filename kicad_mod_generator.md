@@ -14,23 +14,31 @@ from kicad_mod_generator import parser
 
 parser = KicadModParser(MyFootprint)  # it's only a concept
 
-class MyFootprint(class):
+class MyFootprint(KicadFootprint):
     def __init__(self):
         pass
 
-    def arguments(self, parser):
+    def arguments(self):
         parser.addArgument('name', type=str)
         parser.addArgument('datasheet', type=str)
         parser.addArgument('dimension_A', type=int)
         parser.addArgument('dimension_B', type=int)
         parser.addArgument('Dimension_C', type=int)
 
-    def generate_footprint(self, arg, out_file):
+    def generate_footprint(self, out_file):
         return None
 
-    def generate_3d_model(self, arg, out_file):
+    def generate_3d_model(self, out_file):
         return None
 
 if __name__ == '__main__':
     parser.parse()
 ```
+
+The script should be able to be called like:
+
+```
+./demo_footprint.py spec1.csv spec2.csv spec3.yml -v
+```
+
+But also inside python (where I have to think of an implementation ^^)
