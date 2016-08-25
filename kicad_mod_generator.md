@@ -42,3 +42,18 @@ The script should be able to be called like:
 ```
 
 But also inside python (where I have to think of an implementation ^^)
+
+### Grammar for dimensions
+
+To make an IPC compliant footprint generator, the component dimensions must be specified with 
+tolerances, either as an interval of maximum and minimum, or as a nominal value with a +/- 
+tolerance. Examples:
+
+1. `4.3` Exact nominal value
+2. `4.3+-0.3` Nominal value and symmetrical tolerance (4.0 to 4.6)
+3. `4.3+0.0-0.5` Nominal value with asymmetrical tolerances (3.8 to 4.3)
+4. `4.0_4.6` Range tolerance (identical to example 2)
+5. `<4.6` or `_4.6` Only maximum value
+6. `>4.3` or `4.3_` Only minimum value
+
+By default the quantities would be only in mm, but it could be possible to accept other units like mils later on (fairly low priority).
