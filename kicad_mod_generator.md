@@ -38,7 +38,7 @@ if __name__ == '__main__':
 The script should be able to be called like:
 
 ```
-./demo_footprint.py spec1.csv spec2.csv spec3.yml -v
+./demo_footprint.py spec1.csv spec2.csv spec3.yml -v dir=Demo.pretty
 ```
 
 But also inside python (where I have to think of an implementation ^^)
