@@ -2,5 +2,5 @@ Idea would be generating models using python as base language. The whole framewo
 
 Current project members:
 
-* @pointhi (irc: pointhi)
-* @iromero91 (irc: cyborg_ar)
+* [@pointhi](https://github.com/pointhi) (irc: pointhi) (footprint generator)
+* [@iromero91](https://github.com/iromero91) (irc: cyborg_ar) (3d model generator)
