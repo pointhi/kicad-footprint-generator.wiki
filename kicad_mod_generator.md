@@ -36,7 +36,7 @@ parser = KicadModParser(MyFootprint)
 parser.description = "some example footprint"
 parser.set_arguments([{'arg':'name', type:str},
                       {'arg':'datasheet', type:str}])
-parser.add_argument('dimension_A', type=int) # other way of defining arguments, which would require more codeing
+parser.add_argument('dimension_A', type=int) # other way of defining arguments, which would require more coding
 parser.add_argument('dimension_B', type=int)
 parser.add_argument('dimension_C', type=int)
 
