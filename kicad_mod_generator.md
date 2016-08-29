@@ -32,7 +32,8 @@ class MyFootprint(KicadFootprint):
     def write_3d_model(self, filename):
         return None
 
-parser = KicadModParser(MyFootprint, name="MyFootprint", description="some example footprint")
+parser = KicadModParser(MyFootprint)
+parser.description = "some example footprint"
 parser.set_arguments([{'arg':'name', type:str},
                       {'arg':'datasheet', type:str}])
 parser.add_argument('dimension_A', type=int) # other way of defining arguments, which would require more codeing
@@ -64,9 +65,11 @@ class KicadModParser(object):
     '''
     Handles parsing of definition files, ..., and create KicadFootprint objects from it
     '''
-    def __init__(self, footprint, **kwargs):
+    def __init__(self, footprint):
         self._arg = []
         self._footprint_arg = []
+        self.name = footprint.__name__
+        self.description = None
 
     def add_argument(self, **kwarg)
         pass
