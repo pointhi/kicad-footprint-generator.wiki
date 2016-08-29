@@ -7,34 +7,6 @@ Current project members:
 
 ### API-Idea (@pointhi)
 
-using an [argparse](https://docs.python.org/2/library/argparse.html) similar api, which is build in a way to support different types of input (csv, yml, call inside python script). So you simply add something like this as generic structure:
-
-```python
-from kicad_mod_generator import parser
-
-parser = KicadModParser(MyFootprint)  # it's only a concept
-
-class MyFootprint(KicadFootprint):
-    def __init__(self):
-        pass
-
-    def arguments(self):
-        parser.addArgument('name', type=str)
-        parser.addArgument('datasheet', type=str)
-        parser.addArgument('dimension_A', type=int)
-        parser.addArgument('dimension_B', type=int)
-        parser.addArgument('Dimension_C', type=int)
-
-    def generate_footprint(self, out_file):
-        return None
-
-    def generate_3d_model(self, out_file):
-        return None
-
-if __name__ == '__main__':
-    parser.parse()
-```
-
 The script should be able to be called like:
 
 ```
@@ -43,7 +15,79 @@ The script should be able to be called like:
 
 But also inside python (where I have to think of an implementation ^^)
 
-### Grammar for dimensions
+using an [argparse](https://docs.python.org/2/library/argparse.html) similar api, which is build in a way to support different types of input (csv, yml, call inside python script) looks like a good idea.
+
+##### Basic Structure v0.2
+
+```python
+from kicad_mod_generator import parser, KicadFootprint
+
+class MyFootprint(KicadFootprint):
+    def __init__(self):
+        KicadFootprint.__init__(self)
+
+    def write_footprint(self, format):
+        return None
+
+    def write_3d_model(self, filename):
+        return None
+
+parser = KicadModParser(MyFootprint)
+parser.set_arguments([{'arg':'name', type:str},
+                     {'arg':'datasheet', type:str}])
+parser.add_argument('dimension_A', type=int) # other way of defining arguments, which would require more codeing
+parser.add_argument('dimension_B', type=int)
+parser.add_argument('dimension_C', type=int)
+
+if __name__ == '__main__':
+    parser.run()
+```
+
+```python
+class KicadFootprint(object):
+    '''
+    Handles generation of a single footprint.
+    All required arguments for this task have to be defined in KicadModParser
+    '''
+    def __init__(self):
+        self._arg = []  # arguments are set by KicadModParser
+
+    def write_footprint(self, filename):
+        raise NotImplementedError("write_footprint has to be implemented by child class")
+
+    def write_3d_model(self, filename):
+        raise NotImplementedError("write_3d_mode has to be implemented by child class")
+```
+
+```python
+class KicadModParser(object):
+    '''
+    Handles parsing of definition files, ..., and create KicadFootprint objects from it
+    '''
+    def __init__(self):
+        self._arg = []
+        self._footprint_arg = []
+
+    def add_argument(self, **kwarg)
+        pass
+
+    def set_arguments(self, arg)
+        pass
+
+    def get_arguments(self)
+        pass
+
+    def parse_file(self, filename)
+        pass
+
+    def run(self):
+        pass  # parse cmd and controll all future operations (reading of files, writing of files, ...)
+
+    def generate_footprint_objects(self)
+        pass
+```
+
+### Grammar for dimensions (@iromero91)
 
 To make an IPC compliant footprint generator, the component dimensions must be specified with 
 tolerances, either as an interval of maximum and minimum, or as a nominal value with a +/- 
