@@ -4,28 +4,43 @@ I want to create some list where we can collect open source tools and libraries 
 
 ### Libraries
 
-* https://github.com/sujitth/kicad-schlib
+* https://github.com/cpavlina/kicad-schlib
+* http://smisioto.no-ip.org/elettronica/kicad/kicad-en.htm
+* http://www.kicadlib.org
 
-### Scripting
+### Scripting/Generators
 
 
 # Footprints
 
 ### Libraries
 
+* https://github.com/cpavlina/kicad-pcblib
 * http://smisioto.no-ip.org/elettronica/kicad/kicad-en.htm
+* http://www.kicadlib.org
 
-### Scripting
+### Scripting/Generators
 
 * https://github.com/KiCad/Footprint_Wizards
 * https://github.com/pointhi/kicad-footprint-generator
+* http://kicad.rohrbacher.net/quickmod.php
 
 
 # 3D-Models
 
 ### Libraries
 
-### Scripting
+* http://www.kicadlib.org
+
+### Scripting/Generators
 
 * https://github.com/iromero91/eda-3dgen
 * https://github.com/easyw/kicad-3d-models-in-freecad
+
+
+# Other
+
+### BOM
+
+* https://github.com/SchrodingersGat/KiBoM
+* https://github.com/iromero91/bomtool
