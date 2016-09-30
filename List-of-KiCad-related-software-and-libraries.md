@@ -32,6 +32,7 @@ I want to create some list where we can collect open source tools and libraries 
 * https://github.com/dlharmon/footgen
 * https://github.com/Diametrix/KiCad-SMD-Chip-Calculator
 * https://github.com/boseji/Kicad-tools/tree/master/modgen
+* https://github.com/ignamv/kicad_scripts
 
 # 3D-Models
 
