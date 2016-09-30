@@ -27,6 +27,7 @@ I want to create some list where we can collect open source tools and libraries 
 * https://github.com/pointhi/kicad-footprint-generator
 * http://kicad.rohrbacher.net/quickmod.php
 * https://github.com/dlharmon/footgen
+* https://github.com/Diametrix/KiCad-SMD-Chip-Calculator
 
 
 # 3D-Models
