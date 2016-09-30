@@ -61,14 +61,18 @@ I want to create some list where we can collect open source tools and libraries 
 
 ### Converters
 
-#### KiCad -> STEP
+#### KiCad --> STEP
 
 * https://sourceforge.net/projects/kicadstepup
 
-#### Eagle -> KiCad
+#### Eagle --> KiCad
 
 * https://github.com/lachlanA/eagle-to-kicad
 * https://github.com/lachlanA/eagle-to-kicad-libs
+
+#### Altium --> KiCad
+
+* https://github.com/thesourcerer8/altium2kicad
 
 ### Other
 
