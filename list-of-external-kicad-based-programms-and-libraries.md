@@ -11,6 +11,8 @@ I want to create some list where we can collect open source tools and libraries 
 ### Scripting/Generators
 
 * http://kicad.rohrbacher.net/quicklib.php
+* https://github.com/boseji/Kicad-tools/tree/master/libgen
+* https://github.com/xesscorp/KiPart
 
 
 # Footprints
@@ -35,6 +37,7 @@ I want to create some list where we can collect open source tools and libraries 
 ### Libraries
 
 * http://www.kicadlib.org
+* https://github.com/easyw/kicad-3d-mcad-models
 
 ### Scripting/Generators
 
@@ -46,5 +49,25 @@ I want to create some list where we can collect open source tools and libraries 
 
 ### BOM
 
+* https://github.com/Jeff-Ciesielski/Boms-Away
 * https://github.com/SchrodingersGat/KiBoM
 * https://github.com/iromero91/bomtool
+
+### Cost calulators
+
+* https://github.com/xesscorp/KiCost
+
+### Converters
+
+#### KiCad -> STEP
+
+* https://sourceforge.net/projects/kicadstepup
+
+#### Eagle -> KiCad
+
+* https://github.com/lachlanA/eagle-to-kicad
+* https://github.com/lachlanA/eagle-to-kicad-libs
+
+### Other
+
+* https://github.com/xesscorp/KiField
