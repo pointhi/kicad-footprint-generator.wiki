@@ -44,6 +44,7 @@ I want to create some list where we can collect open source tools and libraries 
 
 * https://github.com/iromero91/eda-3dgen
 * https://github.com/easyw/kicad-3d-models-in-freecad
+* https://github.com/cbernardo/kicad3Dmodels
 
 
 # Other
