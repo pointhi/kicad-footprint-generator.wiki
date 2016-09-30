@@ -28,7 +28,7 @@ I want to create some list where we can collect open source tools and libraries 
 * http://kicad.rohrbacher.net/quickmod.php
 * https://github.com/dlharmon/footgen
 * https://github.com/Diametrix/KiCad-SMD-Chip-Calculator
-
+* https://github.com/boseji/Kicad-tools/tree/master/modgen
 
 # 3D-Models
 
