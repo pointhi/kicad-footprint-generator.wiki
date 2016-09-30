@@ -6,15 +6,19 @@ I want to create some list where we can collect open source tools and libraries 
 
 * https://github.com/sujitth/kicad-schlib
 
+### Scripting
+
 
 # Footprints
 
 ### Libraries
 
+* http://smisioto.no-ip.org/elettronica/kicad/kicad-en.htm
+
 ### Scripting
 
-* https://github.com/pointhi/kicad-footprint-generator
 * https://github.com/KiCad/Footprint_Wizards
+* https://github.com/pointhi/kicad-footprint-generator
 
 
 # 3D-Models
