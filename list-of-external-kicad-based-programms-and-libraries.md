@@ -27,6 +27,7 @@ I want to create some list where we can collect open source tools and libraries 
 
 * https://github.com/KiCad/Footprint_Wizards
 * https://github.com/pointhi/kicad-footprint-generator
+* http://projects.qi-hardware.com/index.php/p/fped/
 * http://kicad.rohrbacher.net/quickmod.php
 * https://github.com/dlharmon/footgen
 * https://github.com/Diametrix/KiCad-SMD-Chip-Calculator
