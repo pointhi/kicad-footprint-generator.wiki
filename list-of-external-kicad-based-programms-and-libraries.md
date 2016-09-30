@@ -37,6 +37,7 @@ I want to create some list where we can collect open source tools and libraries 
 ### Libraries
 
 * http://www.kicadlib.org
+* http://smisioto.no-ip.org/elettronica/kicad/kicad-en.htm
 * https://github.com/easyw/kicad-3d-mcad-models
 
 ### Scripting/Generators
