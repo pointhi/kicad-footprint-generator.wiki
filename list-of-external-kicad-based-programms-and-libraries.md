@@ -1,4 +1,4 @@
-I want to create some list where we can collect external open source tools and libraries for KiCad, so people can look for existing sollutions before creating their own
+I want to create some list where we can collect open source tools and libraries for KiCad, so people can look for existing solutions before creating their own ones.
 
 # Schematic symbols
 
