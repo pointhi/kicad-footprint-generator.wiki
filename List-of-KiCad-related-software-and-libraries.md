@@ -83,3 +83,4 @@ I want to create some list where we can collect open source tools and libraries 
 * https://github.com/xesscorp/KiField
 * https://hackaday.com/2012/12/17/automated-pcb-panelization
 * https://github.com/adamgreig/agg-kicad
+* https://github.com/koalo/KiCad_PCBmerge
