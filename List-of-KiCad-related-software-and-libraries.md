@@ -1,5 +1,11 @@
 I want to create some list where we can collect open source tools and libraries for KiCad, so people can look for existing solutions before creating their own ones.
 
+# Schematic
+
+### Scripting/Generators
+
+* https://xesscorp.github.io/skidl/docs/_build/singlehtml/index.html
+
 # Schematic symbols
 
 ### Libraries
