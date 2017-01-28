@@ -64,6 +64,7 @@ I want to create some list where we can collect open source tools and libraries 
 * https://github.com/SchrodingersGat/KiBoM
 * https://github.com/iromero91/bomtool
 * https://github.com/HashDefineElectronics/KiCad_BOM_Wizard
+* https://github.com/KarlZeilhofer/kicad2csvbom
 
 ### Cost calulators
 
@@ -90,3 +91,5 @@ I want to create some list where we can collect open source tools and libraries 
 * https://hackaday.com/2012/12/17/automated-pcb-panelization
 * https://github.com/adamgreig/agg-kicad
 * https://github.com/koalo/KiCad_PCBmerge
+* https://github.com/BPJWES/KiCAD_Partslist_editor
+* https://github.com/KarlZeilhofer/KiCadSheetRearranger
