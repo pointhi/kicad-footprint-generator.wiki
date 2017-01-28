@@ -4,7 +4,7 @@ I want to create some list where we can collect open source tools and libraries 
 
 ### Scripting/Generators
 
-* https://xesscorp.github.io/skidl/docs/_build/singlehtml/index.html
+* https://xesscorp.github.io/skidl
 
 # Schematic symbols
 
