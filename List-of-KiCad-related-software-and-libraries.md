@@ -40,6 +40,7 @@ I want to create some list where we can collect open source tools and libraries 
 * https://github.com/Diametrix/KiCad-SMD-Chip-Calculator
 * https://github.com/boseji/Kicad-tools/tree/master/modgen
 * https://github.com/ignamv/kicad_scripts
+* https://github.com/monostable/footwork
 
 # 3D-Models
 
