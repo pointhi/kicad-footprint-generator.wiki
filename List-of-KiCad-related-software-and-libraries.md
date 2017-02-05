@@ -65,6 +65,7 @@ I want to create some list where we can collect open source tools and libraries 
 * https://github.com/iromero91/bomtool
 * https://github.com/HashDefineElectronics/KiCad_BOM_Wizard
 * https://github.com/KarlZeilhofer/kicad2csvbom
+* https://1clickbom.com
 
 ### Cost calulators
 
