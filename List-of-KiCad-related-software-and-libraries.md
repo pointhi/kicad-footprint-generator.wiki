@@ -95,3 +95,4 @@ I want to create some list where we can collect open source tools and libraries 
 * https://github.com/koalo/KiCad_PCBmerge
 * https://github.com/BPJWES/KiCAD_Partslist_editor
 * https://github.com/KarlZeilhofer/KiCadSheetRearranger
+* https://neo900.org/stuff/eeshow/
