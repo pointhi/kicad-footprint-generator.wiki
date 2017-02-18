@@ -97,3 +97,4 @@ I want to create some list where we can collect open source tools and libraries 
 * https://github.com/BPJWES/KiCAD_Partslist_editor
 * https://github.com/KarlZeilhofer/KiCadSheetRearranger
 * https://neo900.org/stuff/eeshow/
+* https://github.com/madworm/KiCad-Stuff/tree/master/scripts/visual-diffs_on_gerber-files
