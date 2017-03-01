@@ -28,6 +28,7 @@ I want to create some list where we can collect open source tools and libraries 
 * https://github.com/cpavlina/kicad-pcblib
 * http://smisioto.no-ip.org/elettronica/kicad/kicad-en.htm
 * http://www.kicadlib.org
+* https://github.com/rohbotics/IPC7351-Nominal.pretty
 
 ### Scripting/Generators
 
