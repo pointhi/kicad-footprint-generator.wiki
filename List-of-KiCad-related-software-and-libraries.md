@@ -91,6 +91,10 @@ I want to create some list where we can collect open source tools and libraries 
 
 * https://github.com/thesourcerer8/altium2kicad
 
+### Lists of Kicad related tools
+
+* https://github.com/xesscorp/kicad-3rd-party-tools
+
 ### Other
 
 * https://github.com/xesscorp/KiField
