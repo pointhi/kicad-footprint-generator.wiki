@@ -42,6 +42,7 @@ I want to create some list where we can collect open source tools and libraries 
 * https://github.com/boseji/Kicad-tools/tree/master/modgen
 * https://github.com/ignamv/kicad_scripts
 * https://github.com/monostable/footwork
+* https://github.com/qeda/qeda
 
 # 3D-Models
 
