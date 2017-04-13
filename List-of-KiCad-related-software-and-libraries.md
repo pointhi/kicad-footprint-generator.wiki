@@ -96,6 +96,10 @@ I want to create some list where we can collect open source tools and libraries 
 
 * https://github.com/xesscorp/kicad-3rd-party-tools
 
+### Svg renderer
+
+* https://github.com/yaqwsx/PcbDraw
+
 ### Other
 
 * https://github.com/xesscorp/KiField
