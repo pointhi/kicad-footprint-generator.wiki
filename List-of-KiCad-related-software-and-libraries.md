@@ -111,3 +111,4 @@ I want to create some list where we can collect open source tools and libraries 
 * https://neo900.org/stuff/eeshow/ (https://neo900.org/git/eeshow/)
 * https://github.com/madworm/KiCad-Stuff/tree/master/scripts/visual-diffs_on_gerber-files
 * https://gitlab.com/define-private-public/kicad_footprint_scaler
+* http://projects.borg.ch/electronics/kicad/panelize.html
