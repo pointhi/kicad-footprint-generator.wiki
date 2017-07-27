@@ -99,6 +99,7 @@ I want to create some list where we can collect open source tools and libraries 
 ### Svg renderer
 
 * https://github.com/yaqwsx/PcbDraw
+* https://github.com/h4x0riz3d/pimpmypcbnewsvg
 
 ### Other
 
