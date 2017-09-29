@@ -19,7 +19,7 @@ I want to create some list where we can collect open source tools and libraries 
 * http://kicad.rohrbacher.net/quicklib.php
 * https://github.com/boseji/Kicad-tools/tree/master/libgen
 * https://github.com/xesscorp/KiPart
-
+* https://github.com/Robotips/uConfig
 
 # Footprints
 
