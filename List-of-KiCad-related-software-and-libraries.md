@@ -30,6 +30,7 @@ I want to create some list where we can collect open source tools and libraries 
 * http://smisioto.no-ip.org/elettronica/kicad/kicad-en.htm
 * http://www.kicadlib.org
 * https://github.com/rohbotics/IPC7351-Nominal.pretty
+* https://github.com/monostable/kicad_footprints - A repository of all the footprints available online
 
 ### Scripting/Generators
 
