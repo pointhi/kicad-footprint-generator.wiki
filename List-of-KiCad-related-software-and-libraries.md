@@ -63,6 +63,11 @@ I want to create some list where we can collect open source tools and libraries 
 * https://github.com/cbernardo/kicad3Dmodels
 * https://github.com/KammutierSpule/kicad3Dmodels
 
+# pcbnew
+
+### Action Scripts
+
+* https://github.com/jsreynaud/kicad-action-scripts
 
 # Miscellaneous
 
