@@ -80,6 +80,7 @@ I want to create some list where we can collect open source tools and libraries 
 * https://github.com/KarlZeilhofer/kicad2csvbom
 * https://1clickbom.com
 * https://gitlab.com/mseide-msegui/mseuniverse/tree/master/tools/kicad/bom
+* https://github.com/whitequark/kicad-boardview
 
 ### Cost calulators
 
