@@ -92,6 +92,10 @@ I want to create some list where we can collect open source tools and libraries 
 
 * https://sourceforge.net/projects/kicadstepup
 
+#### KiCad --> Solidwork
+
+* https://gitlab.com/nhatkhai/pcbfab2solidwork
+
 #### Eagle --> KiCad
 
 * https://github.com/lachlanA/eagle-to-kicad
