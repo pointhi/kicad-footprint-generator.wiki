@@ -104,3 +104,7 @@ tolerance. Examples:
 6. `>4.3` or `4.3..` Only minimum value
 
 By default the quantities would be only in mm, but it could be possible to accept other units like mils later on (fairly low priority).
+
+# 3D-Data generator?
+
+* https://github.com/cqparts/cqparts
